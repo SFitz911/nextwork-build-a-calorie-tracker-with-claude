@@ -1,0 +1,37 @@
+{
+ "title": "My calorie log chat (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "Setting the rules"
+  },
+  {
+   "instructions": "You keep a food log for one made-up person, Priya. For each meal she reports, add a line with: food, rough calories, protein g, carbs g, fat g, and which meal it was. Her day target is 1,900 kcal and 110 g protein. After each entry, show what's left for the day. Say when a number is a guess."
+  },
+  {
+   "say": "Before we start, how should I describe meals so your estimates are as close as they can be? Give me three short tips."
+  },
+  {
+   "heading": "A day of logging"
+  },
+  {
+   "say": "Breakfast: two scrambled eggs, a slice of wholemeal toast with butter, black coffee."
+  },
+  {
+   "say": "Lunch: a turkey and cheese sandwich and an apple."
+  },
+  {
+   "say": "Snack: a pot of plain Greek yogurt (about 170 g)."
+  },
+  {
+   "say": "Dinner: a bowl of chicken stir-fry with rice, maybe 1.5 cups of rice."
+  },
+  {
+   "heading": "End-of-day check"
+  },
+  {
+   "say": "Show today's log as a table, then the totals against the targets. Which number is most likely to be off, and why?"
+  }
+ ],
+ "note": "This stands in for the vendor's chat app. The prompts are my own words, written for a made-up person; none are copied from the guide."
+}
